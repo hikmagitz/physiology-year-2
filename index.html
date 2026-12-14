@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physiology, year 2</title>
+<meta name="claude:search" content="Physiology study site for second-year medical students covering heart and lung lectures. Read illustrated lessons, use interactive tools for the cardiac cycle, ECG axis, oxygen curve and spirometry, take quizzes and review spaced flashcards. Also known as a revision app, course notes or flashcard deck.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <button id="menu" class="plain" aria-expanded="false" aria-controls="nav">Lectures</button>
+  <a class="brand" href="#home">Physiology</a>
+  <label class="search"><span class="sr">Search all lectures</span>
+    <input id="search" type="search" placeholder="Search, e.g. surfactant" autocomplete="off"></label>
+  <button id="theme" class="plain">Dark</button>
+</header>
+<div class="shell">
+  <nav id="nav" aria-label="Lectures"></nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+<dialog id="zoom"><form method="dialog"><button>Close</button></form><img alt=""><p></p></dialog>
+<noscript>This site needs JavaScript.</noscript>
+<script src="content-heart.js"></script>
+<script src="content-lungs.js"></script>
+<script src="figures.js"></script>
+<script src="widgets.js"></script>
+<script src="sync.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
